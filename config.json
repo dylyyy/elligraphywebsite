@@ -1,0 +1,185 @@
+{
+  "site": {
+    "name": "elligraphy",
+    "tagline": "Custom Calligraphy & Engraving",
+    "description": "Professional custom calligraphy and engraving services for personalized gifts and special occasions",
+    "url": "https://elligraphy.com",
+    "email": "hello@elligraphy.com",
+    "phone": "(123) 456-7890"
+  },
+  "branding": {
+    "primary_color": "#1a1a1a",
+    "secondary_color": "#f5f5f5",
+    "accent_gold": "#d4af37",
+    "accent_rose_gold": "#c6a4a4",
+    "text_dark": "#333333",
+    "text_light": "#666666",
+    "border_color": "#e0e0e0"
+  },
+  "typography": {
+    "primary_font": "Poppins, Segoe UI, sans-serif",
+    "heading_font": "Playfair Display, Georgia, serif",
+    "base_size": "16px"
+  },
+  "business": {
+    "hours": {
+      "monday": "10:00 AM - 6:00 PM",
+      "tuesday": "10:00 AM - 6:00 PM",
+      "wednesday": "10:00 AM - 6:00 PM",
+      "thursday": "10:00 AM - 6:00 PM",
+      "friday": "10:00 AM - 6:00 PM",
+      "saturday": "12:00 PM - 5:00 PM",
+      "sunday": "Closed"
+    },
+    "services": [
+      {
+        "id": 1,
+        "name": "Custom Engraving",
+        "description": "Precision engraving on glass, wood, leather, and metal using state-of-the-art drill equipment",
+        "price_from": 25,
+        "icon": "✦"
+      },
+      {
+        "id": 2,
+        "name": "Calligraphy Art",
+        "description": "Handwritten calligraphy for invitations, certificates, and custom artwork",
+        "price_from": 50,
+        "icon": "✦"
+      },
+      {
+        "id": 3,
+        "name": "Monogramming",
+        "description": "Elegant monograms for personalized gifts and special items",
+        "price_from": 35,
+        "icon": "✦"
+      },
+      {
+        "id": 4,
+        "name": "Bulk Orders",
+        "description": "Corporate gifts and event engraving with special bulk pricing",
+        "price_from": null,
+        "price_label": "Custom Quote",
+        "icon": "✦"
+      },
+      {
+        "id": 5,
+        "name": "Design Consultation",
+        "description": "Professional guidance on fonts, layouts, and design for your perfect piece",
+        "price_from": 0,
+        "price_label": "Free",
+        "icon": "✦"
+      },
+      {
+        "id": 6,
+        "name": "Rush Service",
+        "description": "Fast-track your order with our expedited processing options",
+        "price_label": "+50%",
+        "icon": "✦"
+      }
+    ]
+  },
+  "social_media": {
+    "instagram": "https://instagram.com/elligraphy",
+    "pinterest": "https://pinterest.com/elligraphy",
+    "facebook": "https://facebook.com/elligraphy"
+  },
+  "gallery": {
+    "featured_count": 9,
+    "items": [
+      {
+        "id": 1,
+        "filename": "work-1.jpg",
+        "title": "Engraved Wine Glass",
+        "alt": "Custom engraved wine glass"
+      },
+      {
+        "id": 2,
+        "filename": "work-2.jpg",
+        "title": "Jewelry Box Engraving",
+        "alt": "Personalized jewelry box"
+      },
+      {
+        "id": 3,
+        "filename": "work-3.jpg",
+        "title": "Wedding Invitations",
+        "alt": "Custom calligraphy invitation"
+      },
+      {
+        "id": 4,
+        "filename": "work-4.jpg",
+        "title": "Personalized Pen Sets",
+        "alt": "Engraved pen set"
+      },
+      {
+        "id": 5,
+        "filename": "work-5.jpg",
+        "title": "Mirror Engraving",
+        "alt": "Custom mirror engraving"
+      },
+      {
+        "id": 6,
+        "filename": "work-6.jpg",
+        "title": "Leather Monogramming",
+        "alt": "Monogrammed leather wallet"
+      },
+      {
+        "id": 7,
+        "filename": "work-7.jpg",
+        "title": "Personalized Keychains",
+        "alt": "Engraved keychain"
+      },
+      {
+        "id": 8,
+        "filename": "work-8.jpg",
+        "title": "Photo Frame Engraving",
+        "alt": "Custom photo frame"
+      },
+      {
+        "id": 9,
+        "filename": "work-9.jpg",
+        "title": "Watch Box Engraving",
+        "alt": "Engraved watch box"
+      }
+    ]
+  },
+  "pages": {
+    "home": {
+      "path": "index.html",
+      "title": "Home - elligraphy",
+      "sections": ["hero", "gallery", "services", "about", "contact", "order"]
+    },
+    "gallery": {
+      "path": "pages/gallery.html",
+      "title": "Gallery - elligraphy",
+      "status": "planned"
+    },
+    "about": {
+      "path": "pages/about.html",
+      "title": "About Us - elligraphy",
+      "status": "planned"
+    },
+    "services": {
+      "path": "pages/services.html",
+      "title": "Services - elligraphy",
+      "status": "planned"
+    },
+    "custom_order": {
+      "path": "pages/custom-order.html",
+      "title": "Custom Order - elligraphy",
+      "status": "planned"
+    },
+    "contact": {
+      "path": "pages/contact.html",
+      "title": "Contact - elligraphy",
+      "status": "planned"
+    }
+  },
+  "seo": {
+    "language": "en",
+    "charset": "UTF-8",
+    "viewport": "width=device-width, initial-scale=1.0",
+    "author": "elligraphy"
+  },
+  "version": "1.0.0",
+  "created": "2026-01-01"
+}
