@@ -5,26 +5,10 @@
 
 export function Navbar() {
     return `
-        <nav class="navbar">
+        <nav class="navbar" id="navbar">
             <div class="nav-container">
-                <div class="nav-logo">
-                    <a href="#/">
-                        <span class="logo-text">elligraphy</span>
-                    </a>
-                </div>
-                
-                <!-- Mobile Menu Toggle -->
-                <div class="menu-toggle" id="menuToggle">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
-                
-                <!-- Navigation Links -->
-                <ul class="nav-menu" id="navMenu">
-                    <li class="nav-item">
-                        <a href="#/" class="nav-link">Home</a>
-                    </li>
+                <!-- Left Navigation Links -->
+                <ul class="nav-menu nav-left" id="navMenu">
                     <li class="nav-item">
                         <a href="#/services" class="nav-link">Services</a>
                     </li>
@@ -37,11 +21,44 @@ export function Navbar() {
                     <li class="nav-item">
                         <a href="#/contact" class="nav-link">Contact</a>
                     </li>
-                    <li class="nav-item">
-                        <a href="#/order" class="nav-link nav-cta">Order Now</a>
-                    </li>
                 </ul>
+                
+                <!-- Centered Logo -->
+                <div class="nav-logo">
+                    <a href="#/">
+                        <span class="logo-text">elligraphy</span>
+                    </a>
+                </div>
+                
+                <!-- Right Button -->
+                <div class="nav-right">
+                    <div class="menu-toggle" id="menuToggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <a href="#/order" class="nav-cta">Order Now</a>
+                </div>
             </div>
         </nav>
     `;
+}
+
+export function setupNavbarScroll() {
+    const navbar = document.getElementById('navbar');
+    let lastScrollTop = 0;
+
+    window.addEventListener('scroll', () => {
+        const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+        
+        if (scrollTop > lastScrollTop && scrollTop > 100) {
+            // Scrolling DOWN
+            navbar.style.transform = 'translateY(-100%)';
+        } else {
+            // Scrolling UP
+            navbar.style.transform = 'translateY(0)';
+        }
+        
+        lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
+    });
 }

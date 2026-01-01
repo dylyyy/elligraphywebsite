@@ -22,7 +22,7 @@ export async function Contact() {
                         </div>
                         <div class="contact-item">
                             <h4>Phone</h4>
-                            <a href="tel:+1234567890">(123) 456-7890</a>
+                            <a href="tel:+1234567890">8751 7285</a>
                             <p>Monday - Friday, 10am - 6pm</p>
                         </div>
                         <div class="contact-item">
@@ -34,7 +34,7 @@ export async function Contact() {
                         <div class="contact-item">
                             <h4>Follow Us</h4>
                             <div class="social-links">
-                                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+                                <a href="https://www.instagram.com/r8.nic/" target="_blank" rel="noopener noreferrer">Instagram</a>
                                 <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer">Pinterest</a>
                                 <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a>
                             </div>

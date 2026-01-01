@@ -23,94 +23,13 @@ export async function Home() {
                     <p class="section-subtitle">Explore our latest custom creations</p>
                 </div>
 
-                <!-- 3x3 Gallery Grid -->
+                <!-- Featured Work Image -->
                 <div class="gallery-grid">
-                    <!-- Gallery Item 1 -->
                     <div class="gallery-item">
                         <div class="gallery-image-wrapper">
-                            <img src="assets/images/work-1.jpg" alt="Custom engraved wine glass" class="gallery-image">
+                            <img src="assets/images/photo_2026-01-02_00-53-34.jpg" alt="Featured work" class="gallery-image">
                             <div class="gallery-overlay">
-                                <p class="overlay-text">Engraved Wine Glass</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Gallery Item 2 -->
-                    <div class="gallery-item">
-                        <div class="gallery-image-wrapper">
-                            <img src="assets/images/work-2.jpg" alt="Personalized jewelry box" class="gallery-image">
-                            <div class="gallery-overlay">
-                                <p class="overlay-text">Jewelry Box Engraving</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Gallery Item 3 -->
-                    <div class="gallery-item">
-                        <div class="gallery-image-wrapper">
-                            <img src="assets/images/work-3.jpg" alt="Custom calligraphy invitation" class="gallery-image">
-                            <div class="gallery-overlay">
-                                <p class="overlay-text">Wedding Invitations</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Gallery Item 4 -->
-                    <div class="gallery-item">
-                        <div class="gallery-image-wrapper">
-                            <img src="assets/images/work-4.jpg" alt="Engraved pen set" class="gallery-image">
-                            <div class="gallery-overlay">
-                                <p class="overlay-text">Personalized Pen Sets</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Gallery Item 5 -->
-                    <div class="gallery-item">
-                        <div class="gallery-image-wrapper">
-                            <img src="assets/images/work-5.jpg" alt="Custom mirror engraving" class="gallery-image">
-                            <div class="gallery-overlay">
-                                <p class="overlay-text">Mirror Engraving</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Gallery Item 6 -->
-                    <div class="gallery-item">
-                        <div class="gallery-image-wrapper">
-                            <img src="assets/images/work-6.jpg" alt="Monogrammed leather wallet" class="gallery-image">
-                            <div class="gallery-overlay">
-                                <p class="overlay-text">Leather Monogramming</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Gallery Item 7 -->
-                    <div class="gallery-item">
-                        <div class="gallery-image-wrapper">
-                            <img src="assets/images/work-7.jpg" alt="Engraved keychain" class="gallery-image">
-                            <div class="gallery-overlay">
-                                <p class="overlay-text">Personalized Keychains</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Gallery Item 8 -->
-                    <div class="gallery-item">
-                        <div class="gallery-image-wrapper">
-                            <img src="assets/images/work-8.jpg" alt="Custom photo frame" class="gallery-image">
-                            <div class="gallery-overlay">
-                                <p class="overlay-text">Photo Frame Engraving</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Gallery Item 9 -->
-                    <div class="gallery-item">
-                        <div class="gallery-image-wrapper">
-                            <img src="assets/images/work-9.jpg" alt="Engraved watch box" class="gallery-image">
-                            <div class="gallery-overlay">
-                                <p class="overlay-text">Watch Box Engraving</p>
+                                <p class="overlay-text">Custom Creation</p>
                             </div>
                         </div>
                     </div>
@@ -134,49 +53,25 @@ export async function Home() {
                     <!-- Service Card 1 -->
                     <div class="service-card">
                         <div class="service-icon">✦</div>
-                        <h3 class="service-title">Custom Engraving</h3>
-                        <p class="service-description">Precision engraving on glass, wood, leather, and metal using state-of-the-art drill equipment</p>
+                        <h3 class="service-title">Personal Items</h3>
+                        <p class="service-description">Precision engraving on personal items using state-of-the-art drill equipment</p>
                         <p class="service-price">From $25</p>
                     </div>
 
                     <!-- Service Card 2 -->
                     <div class="service-card">
                         <div class="service-icon">✦</div>
-                        <h3 class="service-title">Calligraphy Art</h3>
-                        <p class="service-description">Handwritten calligraphy for invitations, certificates, and custom artwork</p>
-                        <p class="service-price">From $50</p>
+                        <h3 class="service-title">Key Chain Engraving</h3>
+                        <p class="service-description">Custom engraved key chains with your name, initials, or special message</p>
+                        <p class="service-price">From $15</p>
                     </div>
 
                     <!-- Service Card 3 -->
                     <div class="service-card">
                         <div class="service-icon">✦</div>
-                        <h3 class="service-title">Monogramming</h3>
-                        <p class="service-description">Elegant monograms for personalized gifts and special items</p>
-                        <p class="service-price">From $35</p>
-                    </div>
-
-                    <!-- Service Card 4 -->
-                    <div class="service-card">
-                        <div class="service-icon">✦</div>
-                        <h3 class="service-title">Bulk Orders</h3>
-                        <p class="service-description">Corporate gifts and event engraving with special bulk pricing</p>
-                        <p class="service-price">Custom Quote</p>
-                    </div>
-
-                    <!-- Service Card 5 -->
-                    <div class="service-card">
-                        <div class="service-icon">✦</div>
-                        <h3 class="service-title">Design Consultation</h3>
-                        <p class="service-description">Professional guidance on fonts, layouts, and design for your perfect piece</p>
-                        <p class="service-price">Free</p>
-                    </div>
-
-                    <!-- Service Card 6 -->
-                    <div class="service-card">
-                        <div class="service-icon">✦</div>
-                        <h3 class="service-title">Rush Service</h3>
-                        <p class="service-description">Fast-track your order with our expedited processing options</p>
-                        <p class="service-price">+50%</p>
+                        <h3 class="service-title">Perfume Bottle Engraving</h3>
+                        <p class="service-description">Engrave your own perfume bottles with personalized designs (bring your own bottle)</p>
+                        <p class="service-price">From $20</p>
                     </div>
                 </div>
             </div>
@@ -222,7 +117,7 @@ export async function Home() {
                         </div>
                         <div class="contact-item">
                             <h4>Phone</h4>
-                            <a href="tel:+1234567890">(123) 456-7890</a>
+                            <a href="tel:+1234567890">8751 7285</a>
                         </div>
                         <div class="contact-item">
                             <h4>Studio Hours</h4>

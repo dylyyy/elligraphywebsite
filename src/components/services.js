@@ -17,16 +17,16 @@ export async function Services() {
                     <!-- Service Card 1 -->
                     <div class="service-card">
                         <div class="service-icon">✦</div>
-                        <h3 class="service-title">Custom Engraving</h3>
+                        <h3 class="service-title">Personal Items</h3>
                         <p class="service-description">
-                            Precision engraving on glass, wood, leather, and metal using state-of-the-art drill equipment. 
-                            Perfect for corporate gifts, personalized items, and special occasion pieces.
+                            Precision engraving on personal items using state-of-the-art drill equipment. 
+                            Perfect for customizing your everyday belongings with elegant lettering and designs.
                         </p>
                         <ul class="service-features">
-                            <li>Multiple material options</li>
                             <li>Custom font selection</li>
                             <li>Design assistance</li>
                             <li>Fast turnaround</li>
+                            <li>Professional quality</li>
                         </ul>
                         <p class="service-price">From $25</p>
                     </div>
@@ -34,86 +34,35 @@ export async function Services() {
                     <!-- Service Card 2 -->
                     <div class="service-card">
                         <div class="service-icon">✦</div>
-                        <h3 class="service-title">Calligraphy Art</h3>
+                        <h3 class="service-title">Key Chain Engraving</h3>
                         <p class="service-description">
-                            Handwritten calligraphy for invitations, certificates, and custom artwork. 
-                            Each piece is created with meticulous attention to detail using traditional techniques.
+                            Custom engraved key chains with your name, initials, or special message. 
+                            A practical and thoughtful gift for yourself or someone special.
                         </p>
                         <ul class="service-features">
-                            <li>Wedding invitations</li>
-                            <li>Custom certificates</li>
-                            <li>Name cards</li>
-                            <li>Artistic pieces</li>
+                            <li>Multiple keychain styles</li>
+                            <li>Custom font selection</li>
+                            <li>Design assistance</li>
+                            <li>Quick turnaround</li>
                         </ul>
-                        <p class="service-price">From $50</p>
+                        <p class="service-price">From $15</p>
                     </div>
 
                     <!-- Service Card 3 -->
                     <div class="service-card">
                         <div class="service-icon">✦</div>
-                        <h3 class="service-title">Monogramming</h3>
+                        <h3 class="service-title">Perfume Bottle Engraving</h3>
                         <p class="service-description">
-                            Elegant monograms for personalized gifts and special items. 
-                            Add sophistication to leather goods, textiles, and decorative pieces.
+                            Engrave your own perfume bottles with personalized designs and lettering. 
+                            Bring your own bottle and we'll add the perfect engraved touch.
                         </p>
                         <ul class="service-features">
-                            <li>Leather goods</li>
-                            <li>Textile monogramming</li>
-                            <li>Decorative items</li>
-                            <li>Custom designs</li>
+                            <li>Customer-provided bottles</li>
+                            <li>Custom font selection</li>
+                            <li>Design assistance</li>
+                            <li>Professional quality</li>
                         </ul>
-                        <p class="service-price">From $35</p>
-                    </div>
-
-                    <!-- Service Card 4 -->
-                    <div class="service-card">
-                        <div class="service-icon">✦</div>
-                        <h3 class="service-title">Bulk Orders</h3>
-                        <p class="service-description">
-                            Corporate gifts and event engraving with special bulk pricing. 
-                            Perfect for corporate events, weddings, and promotional items.
-                        </p>
-                        <ul class="service-features">
-                            <li>Corporate gifts</li>
-                            <li>Event engraving</li>
-                            <li>Bulk discounts</li>
-                            <li>Project management</li>
-                        </ul>
-                        <p class="service-price">Custom Quote</p>
-                    </div>
-
-                    <!-- Service Card 5 -->
-                    <div class="service-card">
-                        <div class="service-icon">✦</div>
-                        <h3 class="service-title">Design Consultation</h3>
-                        <p class="service-description">
-                            Professional guidance on fonts, layouts, and design for your perfect piece. 
-                            Work with our team to bring your vision to life.
-                        </p>
-                        <ul class="service-features">
-                            <li>Font recommendations</li>
-                            <li>Layout planning</li>
-                            <li>Material advice</li>
-                            <li>Expert guidance</li>
-                        </ul>
-                        <p class="service-price">Free</p>
-                    </div>
-
-                    <!-- Service Card 6 -->
-                    <div class="service-card">
-                        <div class="service-icon">✦</div>
-                        <h3 class="service-title">Rush Service</h3>
-                        <p class="service-description">
-                            Fast-track your order with our expedited processing options. 
-                            When you need it done quickly, we're here to help.
-                        </p>
-                        <ul class="service-features">
-                            <li>Expedited processing</li>
-                            <li>Priority handling</li>
-                            <li>Quick turnaround</li>
-                            <li>Premium service</li>
-                        </ul>
-                        <p class="service-price">+50%</p>
+                        <p class="service-price">From $20</p>
                     </div>
                 </div>
 

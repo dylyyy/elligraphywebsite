@@ -4,7 +4,7 @@
  */
 
 import { Router } from './router.js';
-import { Navbar } from './components/navbar.js';
+import { Navbar, setupNavbarScroll } from './components/navbar.js';
 import { Footer } from './components/footer.js';
 import { Home } from './components/home.js';
 import { Services } from './components/services.js';
@@ -49,7 +49,7 @@ function renderShell() {
 }
 
 /**
- * Initialize navbar interactions (mobile menu toggle, smooth scroll)
+ * Initialize navbar interactions (mobile menu toggle, scroll hide/show)
  */
 function initNavbar() {
     const menuToggle = document.getElementById('menuToggle');
@@ -76,23 +76,8 @@ function initNavbar() {
         });
     });
     
-    // Navbar scroll effect
-    let lastScrollTop = 0;
-    const navbar = document.querySelector('.navbar');
-    
-    const scrollHandler = () => {
-        const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
-        
-        if (scrollTop > 10) {
-            navbar.style.boxShadow = '0 4px 12px rgba(0, 0, 0, 0.12)';
-        } else {
-            navbar.style.boxShadow = '0 2px 8px rgba(0, 0, 0, 0.08)';
-        }
-        
-        lastScrollTop = scrollTop;
-    };
-    
-    window.addEventListener('scroll', scrollHandler);
+    // Setup hide-on-scroll functionality
+    setupNavbarScroll();
 }
 
 /**

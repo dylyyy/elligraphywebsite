@@ -24,15 +24,14 @@ export function Footer() {
                     <div class="footer-section">
                         <h5>Connect</h5>
                         <div class="social-links">
-                            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+                            <a href="https://www.instagram.com/r8.nic/" target="_blank" rel="noopener noreferrer">Instagram</a>
                             <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer">Pinterest</a>
-                            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a>
                         </div>
                     </div>
                     <div class="footer-section">
                         <h5>Contact</h5>
                         <p><a href="mailto:hello@elligraphy.com">hello@elligraphy.com</a></p>
-                        <p><a href="tel:+1234567890">(123) 456-7890</a></p>
+                        <p><a href="tel:+1234567890">8751 7285</a></p>
                     </div>
                 </div>
 
